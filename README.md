@@ -1,9 +1,10 @@
-# Blender DDoS Attack Simulation
 
+<h1 align="center">Blender DDoS Attack Simulation</h1>
+<p align="center">
 A 3D animation made in **Blender** that explains how a **DDoS (Distributed Denial of Service) attack** takes down a data center, and how a **Cloudflare-style anti-DDoS shield** stops it.
 
 ![Blender](https://img.shields.io/badge/Blender-3D-E87D0D?logo=blender&logoColor=white) ![glTF](https://img.shields.io/badge/Models-.glb-4CAF50) ![Git LFS](https://img.shields.io/badge/Git-LFS-F05032?logo=git&logoColor=white) ![Video](https://img.shields.io/badge/Video-1080p%20%C2%B7%2024fps-FF4D5E) ![Cloudflare](https://img.shields.io/badge/Concept-Cloudflare%20Anti--DDoS-F6821F?logo=cloudflare&logoColor=white)
-
+</p>
 ## Demo
 
 <p align="center">
@@ -12,7 +13,11 @@ A 3D animation made in **Blender** that explains how a **DDoS (Distributed Denia
   </video>
 </p>
 
-▶️ **[Watch the full video (MP4, 1 min 08 s)](DDoS_Cloudflare_720p.mp4)**: a botnet of gaming PCs from around the world floods a data center, the servers go red, then a golden shield dome appears and the room returns to normal.
+
+https://github.com/user-attachments/assets/2c0dff26-f5c7-4990-b871-77848fa18cec
+
+
+ a botnet of gaming PCs from around the world floods a data center, the servers go red, then a golden shield dome appears and the room returns to normal.
 
 <!-- If the player above does not load on GitHub: edit this README on github.com, drag DDoS_Cloudflare_720p.mp4 into the editor,
      and paste the https://github.com/user-attachments/... link it generates on its own line. That always gives an inline player. -->
